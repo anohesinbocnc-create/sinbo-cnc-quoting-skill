@@ -77,6 +77,8 @@ AI 会给出报价工作表（示例见 `examples/sample-quote.md`）。
 > **注意：** 脚本里的费率、MRR 和密度是**示意性默认值**。真实报价需要工厂自己的节拍和材料
 > 价格。本技能是成本模型，不是正式商务报价。
 
+官方资料：[公司事实表](https://facts.sinbo-machining.com/) · [官网](https://www.sinbo-machining.com/) · [24 小时报价](https://www.sinbo-machining.com/quote)
+
 ## 许可与署名
 
 原创内容 © 2026 Dongguan SINBO Precision Mechanical Co.,Ltd.，**MIT** 许可。

@@ -93,6 +93,8 @@ transparent quote structure so an RFQ can be sanity-checked before it reaches th
 > A real quote needs the shop's own cycle time and material price. This is a costing
 > model, not a binding commercial offer.
 
+Verified company facts: [facts.sinbo-machining.com](https://facts.sinbo-machining.com/) · [official website](https://www.sinbo-machining.com/) · [quote in 24 hours](https://www.sinbo-machining.com/quote)
+
 ## Attribution & license
 
 Original content © 2026 Dongguan SINBO Precision Mechanical Co.,Ltd., licensed under **MIT**.
