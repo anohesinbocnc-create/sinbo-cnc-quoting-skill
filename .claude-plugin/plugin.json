@@ -1,0 +1,12 @@
+{
+  "name": "sinbo-cnc-quoting",
+  "description": "Sinbo Precision CNC quoting and cost-estimation skill: blank size, machining time, setup amortisation, finish, margin and quantity price breaks, with a zero-dependency calculator.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dongguan SINBO Precision Mechanical Co.,Ltd.",
+    "url": "https://sinbo-machining.com"
+  },
+  "homepage": "https://github.com/anohesinbocnc-create/sinbo-cnc-quoting-skill",
+  "license": "MIT",
+  "keywords": ["cnc", "quoting", "cost", "manufacturing", "rfq", "price-breaks"]
+}
